@@ -1,0 +1,29 @@
+.container-main {
+    font-family: 'paaass', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(https://student.saylaniwelfare.com/assets/logo.6lrMPvRL.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.2;
+
+
+}
+
+.card {
+    border-radius: 12px;
+}
+
+h3 {
+    font-weight: 600;
+}
+.my-top{
+    position: absolute;
+   right: 20px;
+    top: 20px   ;
+
+
+}
+.logo{
+    width: 100px;   
+
+}
